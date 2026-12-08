@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portofolio pribadi Selvy, siswi XI RPL SMKN 2 Cipatujah.">
+  <title>Portofolio Selvy</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Navigasi utama">
+      <a class="logo" href="#beranda">selvy<span>.</span></a>
+      <button class="menu-toggle" type="button" aria-label="Buka menu" aria-expanded="false">☰</button>
+      <ul class="nav-links">
+        <li><a href="#beranda">Beranda</a></li>
+        <li><a href="#tentang">Tentang Saya</a></li>
+        <li><a href="#keahlian">Keahlian</a></li>
+        <li><a href="#proyek">Proyek</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+      </ul>
+      <button class="theme-toggle" type="button" aria-label="Ganti tema">☾</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="beranda" class="hero section container">
+      <div class="hero-content">
+        <p class="eyebrow">HALO, SELAMAT DATANG!</p>
+        <h1>Hai, aku <span>Selvy</span>.</h1>
+        <h2>Calon Web Developer</h2>
+        <p class="hero-text">Aku siswi Rekayasa Perangkat Lunak yang senang belajar teknologi dan membuat website sederhana.</p>
+        <a class="button" href="#proyek">Lihat Proyekku <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="hero-art" aria-label="Ilustrasi dekoratif" role="img">
+        <div class="art-circle"><span>&lt;/&gt;</span></div>
+        <div class="art-tag">creative · curious · learning</div>
+      </div>
+    </section>
+
+    <section id="tentang" class="section section-soft">
+      <div class="container narrow">
+        <p class="eyebrow">KENALAN, YUK</p>
+        <h2 class="section-title">Tentang <span>Saya</span></h2>
+        <p class="section-text">Namaku Selvy, siswi kelas XI jurusan Rekayasa Perangkat Lunak (RPL) di SMKN 2 Cipatujah. Aku tertarik dengan dunia teknologi, terutama pembuatan website. Saat ini aku terus belajar HTML, CSS, dan JavaScript untuk mengembangkan kemampuan dan membuat karya digital.</p>
+        <div class="info-chips"><span>SMKN 2 Cipatujah</span><span>Kelas XI RPL</span><span>Web Developer</span></div>
+      </div>
+    </section>
+
+    <section id="keahlian" class="section container">
+      <p class="eyebrow">YANG SEDANG KUPERLAJARI</p>
+      <h2 class="section-title">Keahlian <span>Saya</span></h2>
+      <div class="skills-grid">
+        <article class="skill-card"><div class="skill-icon">〈/〉</div><h3>HTML</h3><p>Menyusun struktur halaman website.</p></article>
+        <article class="skill-card"><div class="skill-icon">✿</div><h3>CSS</h3><p>Mengatur tampilan, warna, dan layout website.</p></article>
+        <article class="skill-card"><div class="skill-icon">JS</div><h3>JavaScript</h3><p>Mempelajari interaksi dan fungsi website.</p></article>
+      </div>
+    </section>
+
+    <section id="proyek" class="section section-soft">
+      <div class="container">
+        <p class="eyebrow">HASIL BELAJARKU</p>
+        <h2 class="section-title">Proyek <span>Pilihan</span></h2>
+        <div class="projects-grid">
+          <article class="project-card"><div class="project-number">01</div><h3>KasKu</h3><p>Konsep aplikasi pencatatan kas kelas untuk membantu mencatat pembayaran dan melihat rekap kas.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></article>
+          <article class="project-card"><div class="project-number">02</div><h3>Selvy Store</h3><p>Konsep aplikasi kasir toko aksesoris dengan tampilan sederhana untuk mencatat pilihan barang dan transaksi.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></article>
+          <article class="project-card"><div class="project-number">03</div><h3>Jurnal PKL RPL</h3><p>Konsep website jurnal kegiatan PKL untuk membantu menyimpan identitas dan catatan kegiatan harian.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></article>
+        </div>
+        <p class="project-note">Catatan: sesuaikan deskripsi proyek dengan fitur yang benar-benar sudah kamu buat.</p>
+      </div>
+    </section>
+
+    <section id="kontak" class="section container">
+      <div class="contact-box">
+        <p class="eyebrow">ADA YANG INGIN DISAMPAIKAN?</p>
+        <h2 class="section-title">Hubungi <span>Saya</span></h2>
+        <p class="section-text">Terima kasih sudah berkunjung ke portofolioku. Kamu bisa menghubungiku melalui email atau melihat profil GitHub.</p>
+        <div class="contact-links">
+          <a class="button" href="mailto:emailkamu@example.com">Email Saya</a>
+          <a class="button button-outline" href="https://github.com/" target="_blank" rel="noopener">GitHub ↗</a>
+        </div>
+        <p class="project-note">Sebelum dipublikasikan, ganti email contoh dan tautan GitHub dengan milikmu.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><p>© <span id="year"></span> Selvy. Dibuat dengan semangat belajar 💜</p></footer>
+</body>
+</html>
